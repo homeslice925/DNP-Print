@@ -1,0 +1,17 @@
+.build/
+.DS_Store
+Setup/
+.claude/
+.claude-mem/
+CLAUDE.local.md
+.env
+.env.*
+*.app/
+*.pkg
+*.ppd
+*.ppd.gz
+*.icc
+*.icm
+*.ras
+*.CR2
+*.cr2
